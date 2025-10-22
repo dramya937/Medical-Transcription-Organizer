@@ -1,0 +1,2 @@
+Patient John Doe, 54-year-old male, reports shortness of breath and fatigue.
+ECG indicates atrial fibrillation. Prescribed warfarin 5mg daily. Follow-up in two weeks.

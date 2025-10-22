@@ -1,0 +1,5 @@
+{
+    "openai_model": "gpt-4o-mini",
+    "input_folder": "data/transcripts",
+    "output_folder": "data/output"
+}
